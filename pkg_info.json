@@ -1,0 +1,8 @@
+{
+  "filename": "BSgenome.Mfascicularis.NCBI.6.0_1.5.0.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "BSgenome.Mfascicularis.NCBI.6.0",
+  "source_ver": "src/contrib/BSgenome.Mfascicularis.NCBI.6.0_1.5.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/BSgenome.Mfascicularis.NCBI.6.0_1.5.0.tar.gz",
+  "version": "1.5.0"
+}
